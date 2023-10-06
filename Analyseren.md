@@ -1,0 +1,1 @@
+Ik ben begonnen met de uitleg goed door te lezen. Ik ga hierbij gebruik maken van de Development Lifecycle. Ik heb een paar youtube video's gekeken om te kijken waar mijn kennis nog van zit in HTML en CSS.
