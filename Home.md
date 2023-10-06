@@ -1,4 +1,4 @@
-Welcome to the your-tribe-profile-card wiki!
+Development Lifecycle:
 
 Analyseren: https://github.com/Zortux/your-tribe-profile-card/wiki/Analyseren
 
